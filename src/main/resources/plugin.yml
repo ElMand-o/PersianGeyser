@@ -1,0 +1,13 @@
+name: PersianGeyser
+version: '1.0-SNAPSHOT'
+main: ir.elmando.persianGeyser.PersianGeyser
+api-version: '1.21'
+authors: [ ElMando ]
+softdepend:
+  - PlaceholderAPI
+description: A mod based on legends and their stories
+commands:
+  chatreload:
+    description: Reloads the chat configuration
+    usage: /<command>
+    permission: persiangeyser.reload

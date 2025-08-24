@@ -1,0 +1,7 @@
+groups:
+  default:
+    format: "{prefix}{username}{suffix}: {message}"
+  vip:
+    format: "&6[VIP] {username} {message}"
+  admin:
+    format: "&c[Admin] {username}: {message}"
