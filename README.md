@@ -1,6 +1,6 @@
 # PersianGeyser
 
-**PersianGeyser** is a lightweight plugin for [GeyserMC](https://geysermc.org/) that fixes chat direction for **Persian (Farsi) and Arabic messages only**.  
+**PersianGeyser** is a lightweight plugin for [GeyserMC](https://geysermc.org/) that fixes chat direction for **Persian (Farsi) and Arabic messages only**, which was originally made for [EldenGames](https://eldengames.com).  
 English and other left-to-right languages remain untouched.
 
 ---
@@ -16,7 +16,7 @@ English and other left-to-right languages remain untouched.
 
 ## 📦 Installation
 1. Download the latest release from [Releases](./releases).  
-2. Place the `PersianGeyser.jar` file in your `plugins/` folder.  
+2. Place the `.jar` file in your `plugins/` folder.  
 3. Restart your server.  
 4. Done! Only Persian/Arabic messages will be displayed in RTL.
 
