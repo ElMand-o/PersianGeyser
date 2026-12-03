@@ -6,7 +6,7 @@ import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.player.AsyncPlayerChatEvent;
-import org.geysermc.floodgate.api.FloodgateApi;
+import org.geysermc.geyser.api.GeyserApi;
 
 public class ChatListener implements Listener {
 
@@ -55,6 +55,6 @@ public class ChatListener implements Listener {
     }
 
     private boolean isBedrockPlayer(Player player) {
-        return FloodgateApi.getInstance().isFloodgatePlayer(player.getUniqueId());
+    GeyserApi api = GeyserApi.api();
+    return api != null && api.isBedrockPlayer(player.getUniqueId());
     }
-}
